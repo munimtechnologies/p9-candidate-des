@@ -1,0 +1,43 @@
+{
+ "ephemeris": "astropy builtin barycentric (check vs low-precision: 0.0077 au)",
+ "n_chip_rows": 13133,
+ "n_exposures": 478,
+ "n_chip_exposures_matching_meas": 290,
+ "n_meas_exposures": 290,
+ "n_meas_rows": 144763,
+ "n_detections": 118908,
+ "bands": [
+  "Y",
+  "g",
+  "i",
+  "r",
+  "z"
+ ],
+ "per_season": {
+  "2013": {
+   "n": 44464,
+   "nights": 34,
+   "exposures": 120
+  },
+  "2015": {
+   "n": 1535,
+   "nights": 4,
+   "exposures": 22
+  },
+  "2016": {
+   "n": 32804,
+   "nights": 23,
+   "exposures": 63
+  },
+  "2017": {
+   "n": 35463,
+   "nights": 31,
+   "exposures": 77
+  },
+  "2018": {
+   "n": 4642,
+   "nights": 3,
+   "exposures": 8
+  }
+ }
+}

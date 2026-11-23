@@ -1,0 +1,156 @@
+{
+ "project": "p9-candidate-des",
+ "version": "0.1.0",
+ "question": "Is the IRAS-AKARI Planet Nine candidate (Phan et al. 2025) in 2013-2019 DECam data?",
+ "verdict": "NOT_FOUND",
+ "gates": {
+  "G1_data": {
+   "passed": true,
+   "n_detections": 118908,
+   "general_covered_frac": 1.0
+  },
+  "G2_sensitivity": {
+   "passed": true,
+   "n": 131,
+   "recovery": 1.0,
+   "mag_range": [
+    20.0,
+    22.0
+   ]
+  },
+  "G3_null": {
+   "passed": true,
+   "null_links": 0
+  }
+ },
+ "limits": {
+  "general_m50": 23.5,
+  "general_m90": 23.0,
+  "general_covered_m50": 23.5,
+  "general_covered_m90": 23.0,
+  "corridor_m50": 23.5,
+  "corridor_m90": 23.5
+ },
+ "r_lim_used_for_albedo": 23.5,
+ "albedo_needed_to_hide_max_over_grid": 0.221111920114435,
+ "albedo_needed_to_hide_min_over_grid": 0.0008923023815959275,
+ "kinematics": {
+  "scenarios": {
+   "december": {
+    "n": 693,
+    "n_bound": 197,
+    "d_bound_max": 700,
+    "d_bound_min": 100,
+    "d_circular_like_max": 550
+   },
+   "june": {
+    "n": 693,
+    "n_bound": 165,
+    "d_bound_max": 600,
+    "d_bound_min": 100,
+    "d_circular_like_max": 475
+   }
+  },
+  "separation_arcmin": 47.45856106062835,
+  "eq1_check": [
+   {
+    "d_au": 500.0,
+    "phan_eq1_arcmin_per_yr": 3.024917315184847,
+    "circular_arcmin_per_yr": 1.9319627325598183,
+    "escape_arcmin_per_yr": 2.73220789838548
+   },
+   {
+    "d_au": 600.0,
+    "phan_eq1_arcmin_per_yr": 2.3011325668259794,
+    "circular_arcmin_per_yr": 1.469693845669907,
+    "escape_arcmin_per_yr": 2.078460969082653
+   },
+   {
+    "d_au": 700.0,
+    "phan_eq1_arcmin_per_yr": 1.826086956521739,
+    "circular_arcmin_per_yr": 1.166290373857044,
+    "escape_arcmin_per_yr": 1.6493836643738191
+   }
+  ]
+ },
+ "data": {
+  "ephemeris": "astropy builtin barycentric (check vs low-precision: 0.0077 au)",
+  "n_chip_rows": 13133,
+  "n_exposures": 478,
+  "n_chip_exposures_matching_meas": 290,
+  "n_meas_exposures": 290,
+  "n_meas_rows": 144763,
+  "n_detections": 118908,
+  "bands": [
+   "Y",
+   "g",
+   "i",
+   "r",
+   "z"
+  ],
+  "per_season": {
+   "2013": {
+    "n": 44464,
+    "nights": 34,
+    "exposures": 120
+   },
+   "2015": {
+    "n": 1535,
+    "nights": 4,
+    "exposures": 22
+   },
+   "2016": {
+    "n": 32804,
+    "nights": 23,
+    "exposures": 63
+   },
+   "2017": {
+    "n": 35463,
+    "nights": 31,
+    "exposures": 77
+   },
+   "2018": {
+    "n": 4642,
+    "nights": 3,
+    "exposures": 8
+   }
+  }
+ },
+ "real": {
+  "n_links": 0,
+  "n_tracklets": 42,
+  "stats": {
+   "groups": 71887,
+   "overcrowded": 0,
+   "tracklets_raw": 177,
+   "pair_candidates": 0,
+   "pairs_truncated": 0,
+   "prefilter_pass": 0,
+   "lm_fits": 0,
+   "relevant": 106043
+  },
+  "n_strong_single_season": 0,
+  "links": []
+ },
+ "null": {
+  "n_links": 0,
+  "n_tracklets": 3,
+  "stats": {
+   "groups": 58231,
+   "overcrowded": 0,
+   "tracklets_raw": 5,
+   "pair_candidates": 0,
+   "pairs_truncated": 0,
+   "prefilter_pass": 0,
+   "lm_fits": 0,
+   "relevant": 106124
+  }
+ },
+ "injections": {
+  "general": 300,
+  "corridor": 200,
+  "methane_secondary": 100,
+  "methane_secondary_m50": 23.5
+ },
+ "runtime_s": 7957.3582372665405
+}

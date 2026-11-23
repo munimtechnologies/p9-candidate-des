@@ -1,0 +1,15 @@
+{
+ "links": [],
+ "stats": {
+  "groups": 71887,
+  "overcrowded": 0,
+  "tracklets_raw": 177,
+  "pair_candidates": 0,
+  "pairs_truncated": 0,
+  "prefilter_pass": 0,
+  "lm_fits": 0,
+  "relevant": 106043
+ },
+ "n_tracklets": 42,
+ "strong_tracklets": []
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Archival DECam images do not show the IRAS-AKARI Planet Nine candidate"
+abstract: "A pre-registered search of 118,908 single-night DECam detections from 2013-2018 found no slow body on any bound track from the 2006 AKARI position, down to r of about 23.5. Using the discovery paper's own thermal model, the candidate could have been missed only if it is darker than about 7.5% geometric albedo, far darker than Neptune. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/p9-candidate-des"
+url: "https://www.munimtech.com/research/planet-nine-iras-akari-candidate-not-in-decam"
+keywords:
+  - "Negative result"
+  - "Numerical"
+  - "Pre-registered"
+  - "Space"
+references:
+  - type: article
+    title: "Archival DECam images do not show the IRAS-AKARI Planet Nine candidate"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/planet-nine-iras-akari-candidate-not-in-decam"
